@@ -10,6 +10,10 @@ As a registered user
    - So that I can apply for jobs and create job postings
 
 As a registered user
+- I want to view another user's account details
+   - So that I can review their application for my job posting
+
+As a registered user
 - I want to view my account details
    - So that I see what information businesses have access to
 
