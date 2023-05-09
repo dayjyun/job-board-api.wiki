@@ -58,6 +58,8 @@ As a registered user with a business
 - I want to be able to create a job listing
    - So that I can get applicants to apply for those roles
 
+## Job
+
 As a registered user or unregistered user
 - I want to see a specific job listing
    - So that I can assess whether or not I am interested in the job
@@ -70,7 +72,6 @@ As a registered user with a business
 - I want to delete a job listing from the job board
    - So that candidates can no longer apply for that role
 
-## Job
 As a registered user or unregistered user
 - I want to see a list of all jobs available
    - So that I can see what opportunities are open to apply for
