@@ -65,3 +65,16 @@ As a registered user with a business
 As a registered user with a business
 - I want to delete a job listing from the job board
    - So that candidates can no longer apply for that role
+
+## Job
+As a registered user or unregistered user
+- I want to see a list of all jobs available
+   - So that I can see what opportunities are open to apply for
+
+As a registered user with a business
+- I want to see a list of applicants that applied for my job listing
+   - So that I may choose the most suitable candidate
+
+As a registered user
+- I want to apply for a job
+   - So that a business will consider me as a candidate for their business
